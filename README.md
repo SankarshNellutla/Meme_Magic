@@ -82,6 +82,7 @@ streamlit run streamlit_app.py
 
 ## Collaborators
 
+- [Sankarsh Nellutla](https://github.com/SankarshNellutla)
 - [Hrudaya Jinna](https://github.com/hrudayajinna)
 - [Aksheetha Muthunooru](https://github.com/aksheetha)
 - [Anurag Sharma](https://github.com/asharma3196)
